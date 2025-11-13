@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - FestNepal 2025</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&family=Open+Sans:wght@400;600&family=Orbitron:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="main-header">
+        <div class="container">
+            <div class="logo"><h1>FestNepal 2025</h1></div>
+            <nav class="main-nav">
+                <a href="index.html">Home</a>
+                <a href="festival-list.html">Festivals</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="videos.html">Videos</a>
+                <a href="events.html">Events</a>
+                <a href="traditions.html">Traditions</a>
+                <a href="about.html">About</a>
+                <a href="contact.html" class="active">Contact</a>
+                <a href="feedback.html">Feedback</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <h1>Contact Us</h1>
+    </section>
+
+    <section class="content-section">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 20px;">
+                <!-- Contact Form -->
+                <div>
+                    <h2>Send Us a Message</h2>
+                    <form onsubmit="return validateContactForm(event)" style="margin-top: 20px;">
+                        <div class="form-group">
+                            <label for="name">Your Name *</label>
+                            <input type="text" id="name" placeholder="Enter your full name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" placeholder="your.email@example.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject *</label>
+                            <input type="text" id="subject" placeholder="What is this about?" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" rows="6" placeholder="Write your message here..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn">Send Message</button>
+                    </form>
+                </div>
+
+                <!-- Team Information -->
+                <div>
+                    <h2>Our Team</h2>
+                    <div style="margin-top: 20px; line-height: 2;">
+                        <h3 style="color: #FF9933; margin-top: 20px;">Dipesh K.C</h3>
+                        <p><strong>Creator & Lead Developer</strong></p>
+                        <p>Email: dipesh.kc@festnepal.com</p>
+                        <p>Phone: +977-XXX-XXXXXXX</p>
+
+                        <h3 style="color: #FF9933; margin-top: 30px;">Rodha Thapa</h3>
+                        <p><strong>Content & Research</strong></p>
+                        <p>Email: rodha.thapa@festnepal.com</p>
+                        <p>Phone: +977-XXX-XXXXXXX</p>
+
+                        <h3 style="color: #FF9933; margin-top: 30px;">Susant Khadka</h3>
+                        <p><strong>Design & Development</strong></p>
+                        <p>Email: susant.khadka@festnepal.com</p>
+                        <p>Phone: +977-XXX-XXXXXXX</p>
+
+                        <div style="margin-top: 40px; padding: 20px; background-color: #FFF5E6; border-radius: 8px;">
+                            <h3 style="color: #CC0000;">General Inquiries</h3>
+                            <p>Email: info@festnepal.com</p>
+                            <p>Phone: +977-XXX-XXXXXXX</p>
+                            <p>Location: Kathmandu, Nepal</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <p>&copy; 2025 FestNepal | Created by Dipesh K.C, Rodha Thapa, Susant Khadka</p>
+                </div>
+                <div class="footer-section">
+                    <div class="social-links">[Facebook] [Instagram] [Twitter]</div>
+                </div>
+                <div class="footer-section">
+                    <a href="#">Privacy Policy</a>
+                    <a href="about.html">Team Credits</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

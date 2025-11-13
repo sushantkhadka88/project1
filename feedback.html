@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback - FestNepal 2025</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&family=Open+Sans:wght@400;600&family=Orbitron:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="main-header">
+        <div class="container">
+            <div class="logo"><h1>FestNepal 2025</h1></div>
+            <nav class="main-nav">
+                <a href="index.html">Home</a>
+                <a href="festival-list.html">Festivals</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="videos.html">Videos</a>
+                <a href="events.html">Events</a>
+                <a href="traditions.html">Traditions</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="feedback.html" class="active">Feedback</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <h1>Your Feedback Matters</h1>
+    </section>
+
+    <section class="content-section">
+        <div class="container">
+            <p style="text-align: center; font-size: 18px; margin-bottom: 40px;">Help us improve FestNepal by sharing your thoughts and suggestions</p>
+
+            <form onsubmit="return validateFeedbackForm(event)" style="max-width: 700px; margin: 0 auto;">
+                
+                <h2 style="color: #CC0000; margin-bottom: 20px;">Rate Your Experience</h2>
+                <div class="form-group">
+                    <div style="display: flex; gap: 20px; justify-content: center; margin: 30px 0;">
+                        <label style="cursor: pointer;">
+                            <input type="radio" name="rating" value="5" style="margin-right: 5px;">
+                            ⭐⭐⭐⭐⭐ Excellent
+                        </label>
+                        <label style="cursor: pointer;">
+                            <input type="radio" name="rating" value="4" style="margin-right: 5px;">
+                            ⭐⭐⭐⭐ Very Good
+                        </label>
+                        <label style="cursor: pointer;">
+                            <input type="radio" name="rating" value="3" style="margin-right: 5px;">
+                            ⭐⭐⭐ Good
+                        </label>
+                        <label style="cursor: pointer;">
+                            <input type="radio" name="rating" value="2" style="margin-right: 5px;">
+                            ⭐⭐ Fair
+                        </label>
+                        <label style="cursor: pointer;">
+                            <input type="radio" name="rating" value="1" style="margin-right: 5px;">
+                            ⭐ Poor
+                        </label>
+                    </div>
+                </div>
+
+                <h2 style="color: #CC0000; margin: 40px 0 20px;">Feedback Categories</h2>
+                <div class="form-group">
+                    <label style="display: block; margin-bottom: 10px;">
+                        <input type="checkbox" name="category" value="content">
+                        Content Quality & Accuracy
+                    </label>
+                    <label style="display: block; margin-bottom: 10px;">
+                        <input type="checkbox" name="category" value="design">
+                        Website Design & Layout
+                    </label>
+                    <label style="display: block; margin-bottom: 10px;">
+                        <input type="checkbox" name="category" value="navigation">
+                        Navigation & Usability
+                    </label>
+                    <label style="display: block; margin-bottom: 10px;">
+                        <input type="checkbox" name="category" value="features">
+                        Features & Functionality
+                    </label>
+                    <label style="display: block; margin-bottom: 10px;">
+                        <input type="checkbox" name="category" value="performance">
+                        Performance & Speed
+                    </label>
+                    <label style="display: block; margin-bottom: 10px;">
+                        <input type="checkbox" name="category" value="suggestions">
+                        Suggestions for Improvement
+                    </label>
+                </div>
+
+                <h2 style="color: #CC0000; margin: 40px 0 20px;">Your Comments</h2>
+                <div class="form-group">
+                    <textarea id="comments" rows="8" placeholder="Please share your detailed feedback, suggestions, or concerns..." required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="feedback-email">Email (optional)</label>
+                    <input type="email" id="feedback-email" placeholder="If you'd like us to follow up">
+                </div>
+
+                <div style="text-align: center; margin-top: 30px;">
+                    <button type="submit" class="btn" style="padding: 15px 50px; font-size: 18px;">Submit Feedback</button>
+                </div>
+            </form>
+
+            <div style="max-width: 700px; margin: 60px auto; padding: 30px; background-color: #FFF5E6; border-radius: 10px; text-align: center;">
+                <h3 style="color: #FF9933; margin-bottom: 15px;">Thank You!</h3>
+                <p>Your feedback helps us preserve and share Nepali cultural heritage more effectively. Every suggestion matters in our mission to keep traditions alive.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <p>&copy; 2025 FestNepal | Created by Dipesh K.C, Rodha Thapa, Susant Khadka</p>
+                </div>
+                <div class="footer-section">
+                    <div class="social-links">[Facebook] [Instagram] [Twitter]</div>
+                </div>
+                <div class="footer-section">
+                    <a href="#">Privacy Policy</a>
+                    <a href="about.html">Team Credits</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

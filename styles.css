@@ -1,0 +1,386 @@
+/* =================================================================
+   FESTNEPAL 2025 - MAIN STYLESHEET
+   Color Scheme: Saffron (#FF9933), Red (#CC0000), Gold (#D4AF37)
+   Typography: Poppins (headers), Open Sans (body), Orbitron (countdown)
+   ================================================================= */
+
+/* Reset & Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    color: #333333;
+    background-color: #FFFFFF;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header Styles */
+.main-header {
+    background-color: #FF9933;
+    padding: 20px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.main-header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h1 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    color: #FFFFFF;
+    font-size: 28px;
+}
+
+.main-nav {
+    display: flex;
+    gap: 25px;
+}
+
+.main-nav a {
+    font-family: 'Poppins', sans-serif;
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+    color: #D4AF37;
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(135deg, #CC0000, #FF9933);
+    padding: 80px 20px;
+    text-align: center;
+    color: #FFFFFF;
+}
+
+.hero-section h2 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 42px;
+    margin-bottom: 40px;
+}
+
+.countdown-display {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 20px;
+}
+
+.countdown-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.countdown-number {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 64px;
+    font-weight: 700;
+    color: #D4AF37;
+}
+
+.countdown-label {
+    font-family: 'Open Sans', sans-serif;
+    font-size: 18px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.festival-name {
+    font-size: 24px;
+    margin-top: 20px;
+    font-weight: 600;
+}
+
+/* Featured Festivals Section */
+.featured-festivals {
+    padding: 60px 20px;
+    background-color: #f9f9f9;
+}
+
+.featured-festivals h2 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 36px;
+    text-align: center;
+    margin-bottom: 40px;
+    color: #CC0000;
+}
+
+.festival-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.festival-card {
+    background: #FFFFFF;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.festival-card:hover {
+    transform: translateY(-5px);
+}
+
+.festival-image {
+    height: 200px;
+    background-color: #e0e0e0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #999;
+    font-size: 14px;
+}
+
+.festival-card h3 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 24px;
+    padding: 20px 20px 10px;
+    color: #FF9933;
+}
+
+.festival-card p {
+    padding: 0 20px 20px;
+    color: #666;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #CC0000;
+    color: #FFFFFF;
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin: 0 20px 20px;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: #FF9933;
+}
+
+/* Sidebar */
+.sidebar {
+    background-color: #FFF5E6;
+    padding: 40px 20px;
+}
+
+.sidebar h3 {
+    font-family: 'Poppins', sans-serif;
+    color: #CC0000;
+    margin-bottom: 20px;
+}
+
+.upcoming-list {
+    list-style: none;
+}
+
+.upcoming-list li {
+    padding: 10px 0;
+    border-bottom: 1px solid #ddd;
+    color: #333;
+}
+
+/* Footer */
+.main-footer {
+    background-color: #333333;
+    color: #FFFFFF;
+    padding: 30px 20px;
+    margin-top: 40px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.footer-section {
+    margin: 10px 0;
+}
+
+.footer-section a {
+    color: #D4AF37;
+    text-decoration: none;
+    margin: 0 15px;
+}
+
+.footer-section a:hover {
+    color: #FF9933;
+}
+
+.social-links {
+    color: #D4AF37;
+}
+
+/* Responsive Design - Mobile First */
+@media (max-width: 768px) {
+    .main-header .container {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .main-nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+    
+    .countdown-display {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+    
+    .countdown-number {
+        font-size: 48px;
+    }
+    
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+/* Additional Page-Specific Styles */
+.page-header {
+    background: linear-gradient(135deg, #FF9933, #D4AF37);
+    padding: 60px 20px;
+    text-align: center;
+    color: #FFFFFF;
+}
+
+.page-header h1 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 48px;
+}
+
+.content-section {
+    padding: 60px 20px;
+}
+
+.content-section h2 {
+    font-family: 'Poppins', sans-serif;
+    color: #CC0000;
+    margin-bottom: 20px;
+}
+
+/* Table Styles for Festival List */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+th, td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background-color: #FF9933;
+    color: #FFFFFF;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Form Styles */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #333;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    font-family: 'Open Sans', sans-serif;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    border-color: #FF9933;
+    outline: none;
+}
+
+/* Gallery Grid */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+    padding: 20px 0;
+}
+
+.gallery-item {
+    height: 250px;
+    background-color: #e0e0e0;
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #999;
+}
+
+/* Video Grid */
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 30px;
+    padding: 20px 0;
+}
+
+.video-item {
+    background-color: #f5f5f5;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.video-placeholder {
+    height: 250px;
+    background-color: #333;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #999;
+}
+
+.video-info {
+    padding: 20px;
+}
+
+.video-info h3 {
+    font-family: 'Poppins', sans-serif;
+    color: #CC0000;
+    margin-bottom: 10px;
+}

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - FestNepal 2025</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&family=Open+Sans:wght@400;600&family=Orbitron:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="main-header">
+        <div class="container">
+            <div class="logo"><h1>FestNepal 2025</h1></div>
+            <nav class="main-nav">
+                <a href="index.html">Home</a>
+                <a href="festival-list.html">Festivals</a>
+                <a href="gallery.html" class="active">Gallery</a>
+                <a href="videos.html">Videos</a>
+                <a href="events.html">Events</a>
+                <a href="traditions.html">Traditions</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="feedback.html">Feedback</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <h1>Festival Gallery</h1>
+    </section>
+
+    <section class="content-section">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 30px;">
+                <button class="btn" onclick="filterGallery('all')">All</button>
+                <button class="btn" onclick="filterGallery('dashain')">Dashain</button>
+                <button class="btn" onclick="filterGallery('tihar')">Tihar</button>
+                <button class="btn" onclick="filterGallery('holi')">Holi</button>
+                <button class="btn" onclick="filterGallery('teej')">Teej</button>
+                <button class="btn" onclick="filterGallery('sankranti')">Sankranti</button>
+                <button class="btn" onclick="filterGallery('chhath')">Chhath</button>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="dashain">
+                    [Dashain Image 1]<br>Tika Ceremony
+                </div>
+                <div class="gallery-item" data-category="dashain">
+                    [Dashain Image 2]<br>Traditional Swing
+                </div>
+                <div class="gallery-item" data-category="tihar">
+                    [Tihar Image 1]<br>Diyo Lights
+                </div>
+                <div class="gallery-item" data-category="tihar">
+                    [Tihar Image 2]<br>Kukur Tihar
+                </div>
+                <div class="gallery-item" data-category="holi">
+                    [Holi Image 1]<br>Color Celebration
+                </div>
+                <div class="gallery-item" data-category="holi">
+                    [Holi Image 2]<br>Community Gathering
+                </div>
+                <div class="gallery-item" data-category="teej">
+                    [Teej Image 1]<br>Traditional Dance
+                </div>
+                <div class="gallery-item" data-category="teej">
+                    [Teej Image 2]<br>Red Attire
+                </div>
+                <div class="gallery-item" data-category="sankranti">
+                    [Sankranti Image 1]<br>Traditional Foods
+                </div>
+                <div class="gallery-item" data-category="sankranti">
+                    [Sankranti Image 2]<br>Holy Bath
+                </div>
+                <div class="gallery-item" data-category="chhath">
+                    [Chhath Image 1]<br>River Arghya
+                </div>
+                <div class="gallery-item" data-category="chhath">
+                    [Chhath Image 2]<br>Sunrise Worship
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <aside class="sidebar">
+        <div class="container">
+            <h3>Featured Album</h3>
+            <div style="height: 200px; background-color: #e0e0e0; display: flex; align-items: center; justify-content: center; border-radius: 8px; margin-bottom: 10px;">
+                [Featured Album Slider]
+            </div>
+            <p>Explore our curated collection of the most vibrant festival moments from across Nepal.</p>
+        </div>
+    </aside>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <p>&copy; 2025 FestNepal | Created by Dipesh K.C, Rodha Thapa, Susant Khadka</p>
+                </div>
+                <div class="footer-section">
+                    <div class="social-links">[Facebook] [Instagram] [Twitter]</div>
+                </div>
+                <div class="footer-section">
+                    <a href="#">Privacy Policy</a>
+                    <a href="about.html">Team Credits</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
